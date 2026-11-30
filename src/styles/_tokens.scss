@@ -1,0 +1,59 @@
+:root {
+  --color-canvas: #0b1020;
+  --color-magenta: #a78bfa;
+  --color-violet: #8b83f6;
+  --color-green: #67d6b0;
+  --color-cyan: #67c8dc;
+  --color-orange: #f1b878;
+  --color-accent: var(--color-violet);
+  --color-accent-2: var(--color-cyan);
+  --glass-bg: rgba(20, 28, 48, 0.68);
+  --glass-border: rgba(174, 190, 224, 0.14);
+  --text-primary: #f2f5fc;
+  --text-muted: #a7b2c9;
+  --status-submitted: #a8b5cc;
+  --status-assigned: #a78bfa;
+  --status-acknowledged: #67c8dc;
+  --status-in-progress: #f1b878;
+  --status-resolved: #67d6b0;
+  --status-closed: #8490a8;
+  --priority-low: #67c8dc;
+  --priority-medium: #a78bfa;
+  --priority-high: #f1b878;
+  --priority-urgent: #f28a9b;
+  --scrim: 0;
+  --radius-card: 1rem;
+}
+
+[data-palette='0'] {
+  --color-accent: #a78bfa;
+  --color-accent-2: #67c8dc;
+}
+[data-palette='1'] {
+  --color-accent: #67d6b0;
+  --color-accent-2: #67c8dc;
+}
+[data-palette='2'] {
+  --color-accent: #f1b878;
+  --color-accent-2: #a78bfa;
+}
+[data-palette='3'] {
+  --color-accent: #67c8dc;
+  --color-accent-2: #a78bfa;
+}
+[data-palette='4'] {
+  --color-accent: #f28a9b;
+  --color-accent-2: #67d6b0;
+}
+[data-palette='5'] {
+  --color-accent: #8b83f6;
+  --color-accent-2: #f1b878;
+}
+[data-palette='6'] {
+  --color-accent: #67d6b0;
+  --color-accent-2: #a78bfa;
+}
+[data-palette='7'] {
+  --color-accent: #e58caf;
+  --color-accent-2: #67c8dc;
+}

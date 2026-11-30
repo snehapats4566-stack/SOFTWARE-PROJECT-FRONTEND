@@ -1,0 +1,19 @@
+# Dependencies
+/node_modules/
+
+# Angular output and cache
+/dist/
+/.angular/
+/out-tsc/
+/coverage/
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and OS files
+npm-debug.log*
+yarn-error.log*
+.DS_Store
