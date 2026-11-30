@@ -1,0 +1,24 @@
+# Dependencies
+/node_modules/
+
+# Local databases and runtime data
+/data/*.sqlite*
+/data/*.db
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Generated output, logs, and caches
+/dist/
+/coverage/
+/.cache/
+*.log
+npm-debug.log*
+
+# Accidental nested npm lock output
+/backend/package-lock.json
+
+# OS files
+.DS_Store
